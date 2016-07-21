@@ -17,11 +17,23 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 - Advanced bending techniques such as Metalbending or Bloodbending.
 - Player identity: such as culture, etc. Players will choose their Nation. They have a chance of being a bender. Some players have a natural ability which is higher than others. (Data can be reset upon death)
 - Skill levels, can be used to unlock bending abilities. Also, each bending ability has a skill level, so a bender might be more proficient at one technique than another.
+- Scrolls which give players bending XP that boosts their power.
 - The avatar, players have a chance at becoming the avatar. Details are still not determined.
 - Avatar state (obviously)
 
 ##Features that will NOT be implemented
-- NPCs (inevitably get massacred by players, and AI will be difficult)
-- An actual avatar world (would be too hard to implement, just look at how long the LOTR mod is taking.)
-- "Overpowered" players- you can never become as powerful as Yakone or Azula.
+- NPCs (inevitably get massacred by players, and complex AI is difficult to make)
+- An actual avatar world (would be too hard to implement, just look at how long the Lord of the Rings mod is taking.)
+- "Overpowered" players- you can never become as powerful as Yakone or Azula. That would ruin the fun on a server.
 - Nuk-tuk, hero of the South!
+
+##Design goals
+- Simple, intuitive, and fast UI.
+- Avoid items or blocks, instead favoring minimal controls to achieve bending.
+- Realistic animation of bending skills.
+- Performance should be optimal.
+
+##When will this be ready for preview?
+Maybe another month, maybe two. It's hard to say.
+
+Let me repeat- the first release will be a PREVIEW, which will allow the player to access a few interesting bending abilities, but gameplay will not be substantially changed. Later updates, which will include additions such as player skills, more abilities, and advanced techniques, are planned to impact Minecraft much more.
