@@ -37,3 +37,5 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 Maybe another month, maybe two. It's hard to say.
 
 Let me repeat- the first release will be a PREVIEW, which will allow the player to access a few interesting bending abilities, but gameplay will not be substantially changed. Later updates, which will include additions such as player skills, more abilities, and advanced techniques, are planned to impact Minecraft much more.
+
+For now, check back once a week, and keep an eye on the [milestones](https://github.com/CrowsOfWar/AvatarMod/milestones).
