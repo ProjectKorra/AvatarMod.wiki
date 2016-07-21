@@ -1,0 +1,27 @@
+# Homepage
+
+Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.7.10 (given that many other popular mods are using this version) but may be ported to 1.10 once enough features are added.
+
+## Currently implemented features
+- Radial menu for each type of bending
+- Basic earthbending, fully animated blocks (similar to falling sand) that the player can control, throw, and place. Blocks can be picked up from the world.
+- Basic firebending. A stream of fire can be manipulated and thrown. It actually looks semi-realistic.
+
+## WIP features
+- Waterbending. Actually somewhat similar to firebending. An arc of water can be retrieved from water blocks and thrown at enemies. Much more will come.
+- Admin commands for players.
+
+## Planned features
+- All types of bending (airbending)
+- 8 abilities for each type of bending
+- Advanced bending techniques such as Metalbending or Bloodbending.
+- Player identity: such as culture, etc. Players will choose their Nation. They have a chance of being a bender. Some players have a natural ability which is higher than others. (Data can be reset upon death)
+- Skill levels, can be used to unlock bending abilities. Also, each bending ability has a skill level, so a bender might be more proficient at one technique than another.
+- The avatar, players have a chance at becoming the avatar. Details are still not determined.
+- Avatar state (obviously)
+
+##Features that will NOT be implemented
+- NPCs (inevitably get massacred by players, and AI will be difficult)
+- An actual avatar world (would be too hard to implement, just look at how long the LOTR mod is taking.)
+- "Overpowered" players- you can never become as powerful as Yakone or Azula.
+- Nuk-tuk, hero of the South!
