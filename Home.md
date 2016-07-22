@@ -15,9 +15,11 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 - All types of bending (airbending)
 - 8 abilities for each type of bending
 - Advanced bending techniques such as Metalbending or Bloodbending.
-- Player identity: such as culture, etc. Players will choose their Nation. They have a chance of being a bender. Some players have a natural ability which is higher than others. (Data can be reset upon death)
-- Skill levels, can be used to unlock bending abilities. Also, each bending ability has a skill level, so a bender might be more proficient at one technique than another.
+- Player identity: such as culture, etc. Players will choose their Nation. They have a chance of being a bender.
+- Some players have a natural skill level which is higher than others. Thus, certain players may have more opportunities than others. If the player dies, the natural skill level will be set to a new number, to make it fair.
+- Skill levels, can be used to unlock bending abilities. Each bending ability has a skill level, so a bender might be more proficient at one technique than another.
 - Scrolls which give players bending XP that boosts their power.
+- A limited amount of XP which players can spend on bending. They must choose to specialize in certain abilities.
 - The avatar, players have a chance at becoming the avatar. Details are still not determined.
 - Avatar state (obviously)
 
@@ -31,7 +33,12 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 - Simple, intuitive, and fast UI.
 - Avoid items or blocks, instead favoring minimal controls to achieve bending.
 - Realistic animation of bending skills.
-- Performance should be optimal.
+- Varied, interesting, and steady progression.
+- Targeted towards servers.
+- Balanced bending abilities and interesting combat.
+ - The mod is designed to remove "spam-clicking" from PvP.
+ - Bending combat will involve player skills (like reaction time and aiming) but also the player's abilities.
+ - Performance should be optimal.
 
 ##When will this be ready for preview?
 Maybe another month, maybe two. It's hard to say.
