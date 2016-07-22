@@ -3,7 +3,9 @@
 Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.7.10 (given that many other popular mods are using this version) but may be ported to 1.10 once enough features are added.
 
 ## Currently implemented features
-- Radial menu for each type of bending
+- Radial menu for each type of bending.
+ - Keys: Z for earthbending, X for firebending, C for waterbending, and F for airbending.
+ - The controls and radial menus are designed so that players can quickly activate abilities (instead of having to search on their keyboards for them).
 - Basic earthbending, fully animated blocks (similar to falling sand) that the player can control, throw, and place. Blocks can be picked up from the world.
 - Basic firebending. A stream of fire can be manipulated and thrown. It actually looks semi-realistic.
 
@@ -32,6 +34,8 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 ##Design goals
 - Simple, intuitive, and fast UI.
 - Avoid items or blocks, instead favoring minimal controls to achieve bending.
+ - Right now, controls are used through the radial menus.
+ - Avoid key bindings for each ability.
 - Realistic animation of bending skills.
 - Varied, interesting, and steady progression.
 - Targeted towards servers.
