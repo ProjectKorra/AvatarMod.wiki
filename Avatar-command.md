@@ -58,6 +58,8 @@ For in-game help, type in:
 
 The list sub-command, located under the bending sub-command, lists all bending for the given player.
 
+**Notes:** You can only use this if you are opped.
+
 **Syntax:**  
 `/avatar bending list <player>`  
 `player` parameter is the name of who you want to check.
@@ -76,6 +78,8 @@ In game help is found via:
 ### Add
 
 The add sub-command, located under the bending sub-command, adds bending to the given player.
+
+**Notes:** You can only use this if you are opped.
 
 **Syntax:**  
 `/avatar bending add <player> <bending>`
