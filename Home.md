@@ -1,6 +1,6 @@
 # Homepage
 
-Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.7.10 (given that many other popular mods are using this version) but may be ported to 1.10 once enough features are added.
+Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.10. Sorry, but this will NOT be ported to an earlier version... so much things have changed between 1.7.10 and 1.10, that it would be a HUGE headache to manage!
 
 **Please note: The information is not final. Creating this mod is an iterative process, and many things are subject to change.**
 
