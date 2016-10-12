@@ -9,15 +9,16 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
  - Keys: Z for earthbending, X for firebending, C for waterbending, and F for airbending.
  - The controls and radial menus are designed so that players can quickly activate abilities (instead of having to search on their keyboards for them).
  - A bending ability is selected from the radial menu.
-- Basic earthbending, fully animated blocks (similar to falling sand) that the player can control, throw, and place. Blocks can be picked up from the world.
-- Basic firebending. A stream of fire can be manipulated and thrown. It actually looks semi-realistic.
+- Basic earthbending, fully animated blocks (similar to falling sand) that the player can control, throw, and place. Blocks can be picked up from the world. Also a ravine ability.
+- Basic firebending, with a few abilities.
+- Basic waterbending, similar to firebending.
+- Basic admin commands for managing bending
 
 ## WIP features
-- Waterbending. Actually somewhat similar to firebending. An arc of water can be retrieved from water blocks and thrown at enemies. Much more will come.
-- Admin commands for players.
+- More abilities
+- Better abilities
 
 ## Planned features
-- All types of bending (airbending)
 - 8 abilities for each type of bending
  - Too many abilities would mean too many controls, which would make activating an ability a painstaking task.
  - 8 abilities is enough. Some unique abilities shown in the TV show will have to be left out, but most commonly used abilities can fit in.
