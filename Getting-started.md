@@ -25,7 +25,7 @@ x | firebending
 c | waterbending
 f | airbending
 
-_(You may want to rebind the vanilla Dual-wield control to `G`, to avoid conflicts with airbending)_
+**(You need to rebind the vanilla Dual-wield control, to avoid conflicts with airbending)**
 
 After the bending menu is open, drag your mouse to the desired button, and release the key - no mouse needed! This might take a little practice, but you will soon get used to it.
 
