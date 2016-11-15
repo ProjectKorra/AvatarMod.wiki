@@ -1,5 +1,7 @@
 This page contains information and goals for the upcoming Alpha Release 2. 
 
+Since there is so much, this might be split between releases. Especially because it may need to be balanced.
+
 ## The skills update
 
 - Add XP to each bending ability
