@@ -24,3 +24,33 @@ This page contains information and goals for the upcoming Alpha Release 2.
   - Show each ability along with its current XP, and buttons to remove Deadlocks (spend progression point)
   - Show next LOCKED ability and button to unlock it (spend progression point)
   - Layout sort of like Skyrim skills menu??
+
+## Misc. Ideas
+
+A few ideas of how to improve Skills system...
+- Attributes
+ - Like abilities; can spend PPs on them
+ - Affect one aspect of all abilities for that Bending
+ - No XP for them; only spending PPs
+- Encourage player "builds"
+ - Limited # of progression points per player
+ - Must spend PPs wisely, or at least prioritize them
+ - Promotes different strategies for combat, even within one Bending.
+ - Example:
+  - Long range firebenders might focus on Fireball and Endurance (sustained combat)
+  - Close range firebenders would go for Flamethrower and Damage (quick, explosive duels)
+- Only gain XP on ability failure
+ - Naturally creates exponential curves
+ - Must have some sort of "failure"
+- XP gains shouldn't be linear
+ - I actually overlooked this.
+- Scrolls/books that players can find and share
+ - Small XP boost once read
+ - Find in villages or dungeons?
+  - Helps to remove monotony of training
+ - Player written?
+  - Promotes group play
+  - How to prevent players from writing too many?
+   - Spend a PP for each scroll?
+   - For each PP spent on a scroll, subsequent scrolls made by that player would give more XP (encourage Trainer build)
+  - Due to Deadlocks, players couldn't exploit to get infinite XP
