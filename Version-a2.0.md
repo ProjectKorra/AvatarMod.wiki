@@ -2,11 +2,24 @@ This page contains information and goals for the upcoming Alpha Release 2.
 
 Since there is so much, this might be split between releases. Especially because it may need to be balanced.
 
-## The skills update
+## Current features
 
 - Add XP to each bending ability
-- XP will be increased by using ability
-- Some sort of training dummy ...?
+ - from 0-100
+ - increased by using ability
+ - increases ability effectiveness
+- Add command for ability XP
+ - `/avatar ability <get|set> <player> <ability> [amount]`
+- Added skills menu for each bending
+ - Accessed through the radial menu
+ - Lists each ability and its XP
+- Small features
+ - Updated air particle
+ - Radial menu animations
+- Add progression points
+ - Currently just a number for each bending controller
+ - Cannot be increased without commands
+ - `/avatar pps ...`
 
 ## Character Progression
 
@@ -41,11 +54,7 @@ A few ideas of how to improve Skills system...
  - Example:
   - Long range firebenders might focus on Fireball and Endurance (sustained combat)
   - Close range firebenders would go for Flamethrower and Damage (quick, explosive duels)
-- Only gain XP on ability failure
- - Naturally creates exponential curves
- - Must have some sort of "failure"
-- XP gains shouldn't be linear
- - I actually overlooked this.
+- ~~Only gain XP on ability failure~~
 - Scrolls/books that players can find and share
  - Small XP boost once read
  - Find in villages or dungeons?
@@ -56,3 +65,4 @@ A few ideas of how to improve Skills system...
    - Spend a PP for each scroll?
    - For each PP spent on a scroll, subsequent scrolls made by that player would give more XP (encourage Trainer build)
   - Due to Deadlocks, players couldn't exploit to get infinite XP
+- Some sort of training dummy ...?
