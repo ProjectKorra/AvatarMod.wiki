@@ -34,11 +34,10 @@ Since there is so much, this might be split between releases. Especially because
   - 3(?) deadlocks per ability. So one at 33%, 66%, 99%
   - Must be removed by spending a Progression point
   - After getting past a deadlock, significant bonus will be applied - ability progression is not entirely linear.
-- GUI for spending PPs
-  - Show all abilities for a BendingController
-  - Show each ability along with its current XP, and buttons to remove Deadlocks (spend progression point)
+- Enhanced skills GUI
+  - allow spending PPs
+  - add buttons to remove Deadlocks (spend progression point)
   - Show next LOCKED ability and button to unlock it (spend progression point)
-  - Layout sort of like Skyrim skills menu??
 
 ## Misc. Ideas
 
