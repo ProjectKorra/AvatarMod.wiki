@@ -4,10 +4,11 @@ An asterisk (*) means that the feature has been created.
 
 ## New abilities
 
- - Add Earth Wall ability
+ - Earth Wall ability
  - Fire arc should be in hand
  - Add melee combat fire ability
  - Add more damage to air gust
+ - Water transportation ability
 
 ## Other features
 
