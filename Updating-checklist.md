@@ -2,3 +2,4 @@
 * Update GoreCore version (mc version?)
 * Update mcmod.info
 * Remove debug
+* Re-add copyrights
