@@ -12,7 +12,8 @@ This stage of development will mostly be making sure that the mod is playable. T
 
 - [ ] Skills
 
- - More info: see [a2.0](https://github.com/CrowsOfWar/AvatarMod/wiki/Version-a2.0)
+ - See also: [Progression Update](https://github.com/CrowsOfWar/AvatarMod/wiki/Progression-Update)
+ - Partially implemented in [a2.0](https://github.com/CrowsOfWar/AvatarMod/wiki/Version-a2.0)
  - Player gain XP for bending
  - Increased by bending, or special activities (e.g. firebenders go to nether for extra XP??)
  - Allows unlocking of abilities, or strengthening of existing ones
