@@ -17,6 +17,7 @@ It is planned to release for Minecraft 1.11 and will be here probably before 201
  - Updated air particle
  - Radial menu animations
  - Misc fixes
+ - Configuration files
 - Add progression points
  - Currently just a number for each bending controller
  - Cannot be increased without commands
