@@ -3,3 +3,4 @@
 * Update mcmod.info
 * Remove debug
 * Re-add copyrights
+* Format code
