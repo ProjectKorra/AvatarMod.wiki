@@ -1,4 +1,4 @@
-Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.10.
+Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.11.
 
 [Minecraft Forum Post with Weekly Updates](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2726598)
 
@@ -10,4 +10,4 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 
 [Reporting Bugs](https://github.com/CrowsOfWar/AvatarMod/wiki/Reporting-Bugs)
 
-Unfortunately this will NOT be ported to an earlier version. So many things in the code have changed between 1.7.10 and 1.10, that it would be a HUGE headache to manage!
+Unfortunately this will NOT be ported to an earlier version. So many things in the code have changed between 1.7.10 and 1.11, that it would be a HUGE headache to manage!
