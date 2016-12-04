@@ -1,6 +1,6 @@
-This page contains information and goals for the upcoming Alpha Release 2. This has been dubbed "the Experience update" since it adds XP to all abilities.
+This page contains information and goals for Alpha Release 2. This has been dubbed "the Experience update" since it adds XP to all abilities.
 
-It is planned to release for Minecraft 1.11 and will be here probably before 2017.
+It was released on December 3, 2016 and for was for Minecraft 1.11. It is available to download [at CurseForge](https://minecraft.curseforge.com/projects/avatar-mod-2016-out-of-the-iceberg/files/2352123).
 
 ## Features
 
