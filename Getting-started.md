@@ -41,19 +41,19 @@ Generally, the position of the status control indicates the control you should p
 
 Warning: Trying to summon entities may crash the game.
 
-Reference entities by "avatarmod.xxx":
+Reference entities by "avatarmod:xxx":
 
 Entity name | Entity Id
 --- | ---
-Floating block | avatarmod.FloatingBlock
-Fire arc | avatarmod.FireArc
-Water arc | avatarmod.WaterArc
-Air gust | avatarmod.AirGust
-Ravine | avatarmod.Ravine
-Flamethrower flames | avatarmod.Flames
-Wave | avatarmod.Wave
+Floating block | avatarmod:FloatingBlock
+Fire arc | avatarmod:FireArc
+Water arc | avatarmod:WaterArc
+Air gust | avatarmod:AirGust
+Ravine | avatarmod:Ravine
+Flamethrower flames | avatarmod:Flames
+Wave | avatarmod:Wave
 
-For example, to destroy all floating blocks within 5m of the player, use `/kill @e[type=avatarmod.FloatingBlock,r=5]`
+For example, to destroy all floating blocks within 5m of the player, use `/kill @e[type=avatarmod:FloatingBlock,r=5]`
 
 ## Player data
 
