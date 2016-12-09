@@ -1,5 +1,3 @@
-# Getting started
-
 **Note...** the following is subject to change. The mod is still in alpha, which means changes, glitches, and crashes will occur.
 
 ## Bending commands
@@ -36,6 +34,12 @@ Sometimes, bending actions will add icons to your crosshair. These are referred 
 For example, if you use Earthbending to pick up a block, 2 status controls are added: one to place the block, and one to throw the block. If you right-click, you will place the block; if you left-click, you will throw it.
 
 Generally, the position of the status control indicates the control you should press. The water throw status control, activated by left-click, is on the left side of the crosshair.
+
+## Skills Menu
+
+The skills menu is a temporary feature added in [a2.0](https://github.com/CrowsOfWar/AvatarMod/wiki/Version-a2.0). It allows you to see all abilities and their XP for a specific bending. However, it does not currently let you do anything else. When a2.0 was being conceptualized, it was going to also include more features, but they were delayed for time's sake. The skills menu will be expanded in the future. See: [Progression Update](https://github.com/CrowsOfWar/AvatarMod/wiki/Progression-Update).
+
+To access the Skills Menu, press the key for the bending controller and left-click inside the circle. (it should say "click to open")
 
 ## /summon, /kill
 
