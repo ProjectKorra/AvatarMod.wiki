@@ -5,4 +5,6 @@ This contains ideas for future abilities.
 
 # Waterbending
 - a way to move water blocks around (suggested by KnightMythHunterYT)
-- need put out fires
+
+# Firebending
+- fix long range combat
