@@ -2,7 +2,7 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 
 [Minecraft Forum Post with Weekly Updates](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2726598)
 
-[Download @ CurseForge](https://minecraft.curseforge.com/projects/avatar-mod-2016-out-of-the-iceberg)
+[Download @ CurseForge](https://minecraft.curseforge.com/projects/avatar-mod-2-out-of-the-iceberg)
 
 [Getting Started Guide](https://github.com/CrowsOfWar/AvatarMod/wiki/Getting-started)
 
