@@ -2,6 +2,8 @@ The Progression update is a planned release for Avatar Mod which will add some R
 
 Many of these ideas were originally going to be added in [the experience update](https://github.com/CrowsOfWar/AvatarMod/wiki/Version-a2.0), but were cut in order to keep updates flowing.
 
+Most features are planned for a4.0
+
 ## Character Progression
 
 - Added Progression Points
