@@ -19,3 +19,4 @@ This contains ideas for future abilities.
 - repel entities - wall (FavouriteDragon)
 - way to extinguish fires - FavouriteDragon
 - falling slowly / flying - FavouriteDragon
+- elytra higher/boost speed - JP_369
