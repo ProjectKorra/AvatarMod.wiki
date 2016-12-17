@@ -11,6 +11,10 @@ AvatarMod has many different abilities for you to try. There are currently only 
  - Deals damage to mobs and grass in the way
  - Only works on level ground
  - Is a formidable ability which other players must watch out for
+- (upcoming) WIP earth wall
+ - creates a temporary wall
+ - much like a floating block, the wall is made of the blocks that it was used near
+ - the wall will block incoming attacks and mobs (eg arrows, flamethrower, zombies)
 
 ## Firebending
 - Light fire
