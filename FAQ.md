@@ -5,7 +5,8 @@ However, if you aren't using a fake username, please see the [reporting bugs gui
 
 ## Can I make a video,etc of this mod?
 You do realize, I want you to review my mod :p
-Just make sure that you properly attribute me and give a link to my website (av2.io) or this page.
+
+Just make sure that you properly attribute me and give a link to my website (av2.io) or this page. Please do not give links to sites like 9 minecraft or skydaz as [modders hate them](http://stopmodreposts.org/).
 
 ## Can you support Minecraft 1.7.10?
 No, unfortunately the code is changed so much between then and now that it would take too much time to manage 2 different MC versions. Minecraft 1.8 was released over 2 years ago! It's time to switch to the latest Minecraft version.
