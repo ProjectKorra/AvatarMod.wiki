@@ -3,6 +3,10 @@ First of all, if you are using a hacked client, please note that these are not s
 
 However, if you aren't using a fake username, please see the [reporting bugs guide](https://github.com/CrowsOfWar/AvatarMod/wiki/Reporting-Bugs).
 
+## Can I make a video,etc of this mod?
+You do realize, I want you to review my mod :p
+Just make sure that you properly attribute me and give a link to my website (av2.io) or this page.
+
 ## Can you support Minecraft 1.7.10?
 No, unfortunately the code is changed so much between then and now that it would take too much time to manage 2 different MC versions. Minecraft 1.8 was released over 2 years ago! It's time to switch to the latest Minecraft version.
 
