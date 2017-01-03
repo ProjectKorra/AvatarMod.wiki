@@ -9,7 +9,7 @@ An asterisk (*) means that the feature has been created.
   - can be used to transport water
   - can be thrown a short distance
   - is not used in combat
- - Earth Wall ability
+ - * Earth Wall ability
  - Fire arc should be in hand
  - Add melee combat fire ability
  - Add more damage to air gust
