@@ -7,7 +7,7 @@ This contains ideas for future abilities.
 ## Waterbending
 - ~~a way to move water blocks around (suggested by KnightMythHunterYT)~~ Added via water-bubble
 - Water tornado which elevates waterbender
-- Fast transport across water, without a boat
+- ~~Fast transport across water, without a boat~~ Added with water-skating
 
 ## Firebending
 - fix long range combat
