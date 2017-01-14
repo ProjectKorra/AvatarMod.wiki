@@ -15,14 +15,20 @@ An asterisk (*) means that the feature has been created.
 - * Wall jumping
  - allows airbenders to jump when touching a solid block in midair
  - requires some skill to use effectively
+- * Fireball ability
+ - firebenders can create fireballs
+ - controls similar to floating block
+ - creates fiery explosions and lights enemies on fire
+- * Airblade
+ - spinning blade of air capable of slicing enemies
+ - airbenders can now deal damage
 - Fire arc should be in hand
-- Add melee combat fire ability
-- Add better long-range fire ability
+- MIGHT add melee combat fire ability
 - Add more damage to air gust
 
 ## Other features
 
 - * Somewhat supporting offline/hacked clients, singleplayer only
-- Misc tweaks and bug fixes
+- * Misc tweaks and bug fixes
 - A few new textures by EduMC, the new artist
 - Allow custom keybindings for an ability
