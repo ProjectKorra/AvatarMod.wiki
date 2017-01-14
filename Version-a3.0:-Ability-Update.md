@@ -19,6 +19,7 @@ An asterisk (*) means that the feature has been created.
  - firebenders can create fireballs
  - controls similar to floating block
  - creates fiery explosions and lights enemies on fire
+ - better long-range ability than fire arc
 - * Airblade
  - spinning blade of air capable of slicing enemies
  - airbenders can now deal damage
