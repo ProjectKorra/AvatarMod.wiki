@@ -95,4 +95,5 @@ Keep in mind, the exact order of which these will be added is very uncertain. I 
 
 ## Post-1.0
 
-At 1.0, the mod should be basically complete. Other features which are interesting could be added here. Not exactly sure what would, though...
+API for add-ons  
+The mod would be done, so there wouldn't be any more features.
