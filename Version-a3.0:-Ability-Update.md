@@ -32,4 +32,4 @@ An asterisk (*) means that the feature has been created.
 - * Somewhat supporting offline/hacked clients, singleplayer only
 - * Misc tweaks and bug fixes
 - A few new textures by EduMC, the new artist
-- ~~Allow custom keybindings for an ability~~ Not enough time; still planned for later
+- Allow custom keybindings for an ability UNCANCELLED
