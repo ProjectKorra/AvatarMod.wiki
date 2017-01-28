@@ -4,3 +4,7 @@
 * Remove debug
 * Re-add copyrights
 * Format code
+
+build.gradle:
+* Update version
+* Update forge version (if necessary)
