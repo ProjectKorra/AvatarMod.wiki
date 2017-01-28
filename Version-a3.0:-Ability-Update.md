@@ -1,35 +1,47 @@
 This is an upcoming release for AvatarMod2. It will add more abilities to create interesting combat.
 
-An asterisk (*) means that the feature has been created.
+A preview version is planned to be opened on 1/29; it will let people have a change to critique the changes.
+Changelog so far:
 
-## New abilities
+```
+AV2 Changelog :: version a3.0
 
-- * Water Bubble
- - a block-shaped bubble of water which can be picked up and dropped
- - can be used to transport water
- - can be thrown a short distance
- - is not used in combat
-- * Earth Wall ability
-- * Water skating ability
- - allows waterbenders to quickly travel across water
-- * Wall jumping
- - allows airbenders to jump when touching a solid block in midair
- - requires some skill to use effectively
-- * Fireball ability
- - firebenders can create fireballs
- - controls similar to floating block
- - creates fiery explosions and lights enemies on fire
- - better long-range ability than fire arc
-- * Airblade
- - spinning blade of air capable of slicing enemies
- - airbenders can now deal damage
-- Fire arc should be in hand
-- MIGHT add melee combat fire ability
-- Add more damage to air gust
++ Added water bubble ability
++ Added earth wall ability
++ Added /gorecore fixid, which allows you to sync UUID to online
++ Added wall-jumping for airbenders
++ Added fireball ability
++ Added water skating ability
++ Added airblade ability
++ Added version checker
++ Can bind keys to abilities through skills menu
 
-## Other features
+* New textures for radial menu!!
+* New icons for abilities!!
+* Changed water skills menu background
+* Removed some unused assets
+* Offline/hacked support for account UUID fetching; generates random UUID
+* Air gust puts out fires
+* New texture for air particles, provided by EduMC
+* Air jump makes sound
+* Flamethrower flames inherit the firebender's velocity
+* Adjusted default values for configuration files
+* By default, config files ignore anything on them and favor the latest default values
+* Earthbenders can bend grass blocks
+* Sort all keys in config file by alphabetical order
+* Using simpler ability names in '/avatar ability...', e.g. AbilityFireArc -> fire_arc
+* Radial menu is semi-transparent and added option for semi transparency in cosmetic.yml
+* Earthbenders receive a 2x bonus to mining speed for bendable blocks (still need pickaxes though)
+* New logo in Mods menu
+* Greatly reduced XP gain when using abilities
 
-- * Somewhat supporting offline/hacked clients, singleplayer only
-- * Misc tweaks and bug fixes
-- A few new textures by EduMC, the new artist
-- Allow custom keybindings for an ability UNCANCELLED
+> Fixed air gust not working on other players in LAN
+> Fixed crashing for hacked players... don't expect it to work on servers though
+> Fixed UUID cache using LF line endings on windows
+> Fixed config files using LF line endings on windows
+> Fixed '/avatar config' not refreshing config values for skills.yml
+> Fixed water arc not damaging enemies
+> Fix weird Block{Minecraft.stone} entry in stats.yml
+> (hopefully) Fixed bug where radial menu keeps reopening
+> Fixed pressing 'e' doesn't close skills menu
+```
