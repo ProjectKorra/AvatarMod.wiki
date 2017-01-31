@@ -1,6 +1,6 @@
 This is an upcoming release for AvatarMod2. It will add more abilities to create interesting combat.
 
-A preview version is planned to be opened on 1/29; it will let people have a change to critique the changes.
+A preview version was opened on 1/29; it lets people have a change to critique the changes. It is available [at CurseForge](https://minecraft.curseforge.com/projects/avatar-mod-2-out-of-the-iceberg/files/2375740)
 Changelog so far:
 
 ```
