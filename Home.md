@@ -8,6 +8,8 @@ Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: 
 
 [Getting Started Guide](https://github.com/CrowsOfWar/AvatarMod/wiki/Getting-started)
 
+[Suggestions: trello.av2.io](http://trello.av2.io)
+
 [Roadmap](https://github.com/CrowsOfWar/AvatarMod/wiki/Roadmap).
 
 [Reporting Bugs](https://github.com/CrowsOfWar/AvatarMod/wiki/Reporting-Bugs)
