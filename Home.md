@@ -1,5 +1,7 @@
 Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.11.
 
+**Keep in mind, the wiki is probably outdated (especially about current development progress). The Getting Started Guide is still very useful though**
+
 [Official promotional website](http://av2.io)
 
 [Minecraft Forum Post with Weekly Updates](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2726598)
