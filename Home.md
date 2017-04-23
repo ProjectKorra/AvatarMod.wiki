@@ -1,3 +1,14 @@
+# new wiki available
+
+Please see [avatarmod2.wikia.com](http://avatarmod2.wikia.com/wiki/Avatar_Mod_2_Wiki). This is old and may not be updated.
+
+
+***
+***
+***
+
+# (proceed at your own risk)
+
 Welcome to the Bending mod! This mod will add bending from the TV show _Avatar: The Last Airbender_. It is currently being designed for MC 1.11.
 
 **Keep in mind, the wiki is probably outdated (especially about current development progress). The Getting Started Guide is still very useful though**
